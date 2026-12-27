@@ -91,7 +91,7 @@ jobs:
         if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/v1'
 
       - name: Cache local Maven repository
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.m2/repository
           key: provoly-maven-${{ hashFiles('${{ matrix.module }}/pom.xml') }}

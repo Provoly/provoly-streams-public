@@ -40,7 +40,7 @@ jobs:
         run: curl https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json -o known_exploited_vulnerabilities.json
 
       - name: Cache local Maven repository
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         id: cache-maven
         with:
           path: ~/.m2/repository
@@ -81,7 +81,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Cache local Maven repository
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.m2/repository
           key: provoly-maven-${{ hashFiles('**/pom.xml') }}
